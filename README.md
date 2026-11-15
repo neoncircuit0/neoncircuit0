@@ -4,7 +4,7 @@
 
 **100% human made content.** People > Algorithms.
 
-I'm a novice Python developer 🐍 learning in public and building tools that respect user freedom. I enjoy adding to current projects.
+I'm a novice Python developer (and a few others, like Rust) learning in public and building tools that respect user freedom. I enjoy adding to current projects.
 
 I am happy to connect, collaborate, or just chat about FOSS and digital sovereignty.
 
