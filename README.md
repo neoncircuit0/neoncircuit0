@@ -2,7 +2,12 @@
 
 **Digital rights, FOSS, Linux, and privacy advocate.**
 
-🚫 **100% human made content.** People > Algorithms.
+**100% human made content.** People > Algorithms.
+
+I'm a novice Python developer 🐍 learning in public and building tools that respect user freedom. I enjoy adding to current projects.
+
+I am happy to connect, collaborate, or just chat about FOSS and digital sovereignty.
+
 
 ### 🌈 About me
 
@@ -28,15 +33,17 @@
 
 ---
 
-### I don't support
-
-Bigoted folks, projects and companies | AI apologism | Surveillance tech
-
 ### Support
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/U1U82AQ6S8)
 
 Thank you for supporting independent, human made content! 🧡
 
 [![StandWithPalestine](https://raw.githubusercontent.com/TheBSD/StandWithPalestine/main/badges/StandWithPalestine.svg)](https://github.com/TheBSD/StandWithPalestine)
+
+Note
+
+If I'm following you, it is because I like your project or your personality. I really appreciate work that helps me discover something new. Thanks for that.
 
 ## License
 
