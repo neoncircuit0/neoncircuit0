@@ -41,7 +41,7 @@ Thank you for supporting independent, human made content! 🧡
 
 [![StandWithPalestine](https://raw.githubusercontent.com/TheBSD/StandWithPalestine/main/badges/StandWithPalestine.svg)](https://github.com/TheBSD/StandWithPalestine)
 
-Note
+## Note
 
 If I'm following you, it is because I like your project or your personality. I really appreciate work that helps me discover something new. Thanks for that.
 
