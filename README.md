@@ -30,6 +30,7 @@ I am happy to connect, collaborate, or just chat about FOSS and digital sovereig
 ### Projects
 
 - **[dotfiles](https://github.com/neoncircuit0/dotfiles)** - My Linux configs (GPL-3.0)
+- **[audio-configs](https://github.com/neoncircuit0/audio-configs)** - EasyEffects presets for ATH-M50x & Samson Q9U (GPL-3.0)
 
 ---
 
