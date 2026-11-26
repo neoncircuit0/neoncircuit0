@@ -1,13 +1,10 @@
 # 👋 Hi, I'm Bryan
-
 **Digital rights, FOSS, Linux, and privacy advocate.**
-
 **100% human made content.** People > Algorithms.
 
 I'm a novice Python developer (and a few others, like Rust) learning in public and building tools that respect user freedom. I enjoy adding to current projects.
 
 I am happy to connect, collaborate, or just chat about FOSS and digital sovereignty.
-
 
 ### 🌈 About me
 
@@ -31,6 +28,7 @@ I am happy to connect, collaborate, or just chat about FOSS and digital sovereig
 
 - **[dotfiles](https://github.com/neoncircuit0/dotfiles)** - My Linux configs (GPL-3.0)
 - **[audio-configs](https://github.com/neoncircuit0/audio-configs)** - EasyEffects presets for ATH-M50x & Samson Q9U (GPL-3.0)
+- **[homelab](https://github.com/neoncircuit0/homelab)** - Docker Compose configs for self-hosted services (GPL-3.0)
 
 ---
 
