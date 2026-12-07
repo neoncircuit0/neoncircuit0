@@ -1,6 +1,5 @@
 # 👋 Hi, I'm Bryan
 **Digital rights, FOSS, Linux, and privacy advocate.**
-**100% human made content.** People > Algorithms.
 
 I'm a novice Python developer learning and building tools that respect user freedom. I enjoy adding to current projects.
 
